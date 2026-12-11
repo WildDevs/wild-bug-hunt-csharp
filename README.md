@@ -1,9 +1,16 @@
 # Wild Bug Hunt: C\#
 
-[![CI](https://img.shields.io/badge/CI-Gitea%20Actions-2088FF?logo=gitea&logoColor=white)](https://git.wild-devs.net/WildDevs/wild-bug-hunt-csharp/actions)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Discord](https://img.shields.io/badge/Discord-join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.wild-devs.net)
-[![.NET 8+](https://img.shields.io/badge/.NET-8%2B-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+<div align="center">
+
+<img src="docs/assets/hero-csharp.svg" alt="Wild Bug Hunt: C# terminal banner" width="900">
+
+<p><strong>Nine broken projects. One bug each. Learn to read the failure.</strong></p>
+
+<a href="https://git.wild-devs.net/WildDevs/wild-bug-hunt-csharp/actions"><img src="https://img.shields.io/badge/CI-Gitea%20Actions-2088FF?logo=gitea&logoColor=white" alt="CI"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
+<a href="https://discord.wild-devs.net"><img src="https://img.shields.io/badge/Discord-join%20the%20community-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+
+</div>
 
 A hands-on debugging playground for IT learners. Nine small C# projects, each
 with one realistic bug and a failing test. Read the failure, form a hypothesis,
