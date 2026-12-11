@@ -127,6 +127,7 @@ command_test() {
     else
       failed=$((failed + 1))
       printf 'FAIL %s\n' "$slug"
+      tail -20 "/tmp/wild-bug-hunt-csharp-$slug.log" || true
     fi
   done
   printf '\n%d/%d challenges passed.\n' "$passed" "$total"
