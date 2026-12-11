@@ -4,18 +4,18 @@ Neun kleine, absichtlich kaputte C#-Projekte für IT-Lernende. Jede Challenge
 enthält genau einen Bug und einen fehlschlagenden Test. Du reparierst den Code,
 bis die Tests grün sind.
 
-Das ist die C#-Variante der JavaScript-, Python- und Java-Tracks. Challenge-IDs,
-Level und Szenarien sind identisch.
+Das ist die C#-Variante der JavaScript-, Python- und Java-Tracks. Challenge-IDs
+und Szenarien sind identisch.
 
 ## Voraussetzungen
 
 - .NET 8 SDK oder neuer
-- Bash
+- Bash unter Linux/macOS oder `cmd` unter Windows
 - Sonst nichts
 
 Kein NuGet-Paket, Test-Framework, Docker, Account oder Backend nötig. Die Tests
 nutzen einen kleinen lokalen Harness, damit ein frischer Checkout nur
-`dotnet run` braucht.
+`dotnet run` braucht. Der Runner ist ein normales .NET-Konsolenprojekt.
 
 ## Schnellstart
 
@@ -23,6 +23,9 @@ nutzen einen kleinen lokalen Harness, damit ein frischer Checkout nur
 ./scripts/bug-hunt.sh list
 ./scripts/bug-hunt.sh check 01-pagination-off-by-one
 ```
+
+Unter Windows: `scripts\bug-hunt.cmd list` und
+`scripts\bug-hunt.cmd check 01-pagination-off-by-one`.
 
 Öffne `challenges/<slug>/README.de.md` für Szenario, erwartetes Verhalten und
 Hinweise. Die englische Fassung liegt in `README.md`.
@@ -39,6 +42,8 @@ Hinweise. Die englische Fassung liegt in `README.md`.
 ./scripts/bug-hunt.sh result
 ./scripts/bug-hunt.sh share
 ```
+
+Unter Windows `./scripts/bug-hunt.sh` durch `scripts\bug-hunt.cmd` ersetzen.
 
 `check` startet das Challenge-Projekt im Release-Modus. Jedes Projekt kompiliert
 `src/` und `tests/` zusammen mit `shared/TestSupport.cs`.
@@ -85,4 +90,7 @@ kann später ergänzt werden, ohne den Challenge-Code zu ändern.
 
 ## Lizenz
 
-MIT
+[MIT](LICENSE). Siehe [LICENSE](LICENSE) für den vollständigen Text.
+
+Built by [Wild Devs](https://wild-devs.net).
+
