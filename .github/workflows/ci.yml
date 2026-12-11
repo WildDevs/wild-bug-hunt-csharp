@@ -19,6 +19,13 @@ jobs:
           echo "dotnet=$(command -v dotnet || true)"
           echo "DOTNET_ROOT=${DOTNET_ROOT:-}"
           ls -l /usr/share/dotnet/dotnet || true
+      - name: Install ICU
+        run: |
+          if command -v apt-get >/dev/null 2>&1; then
+            if command -v sudo >/dev/null 2>&1; then SUDO=sudo; else SUDO=""; fi
+            $SUDO apt-get update -qq
+            $SUDO apt-get install -y -qq libicu-dev
+          fi
       - run: ./scripts/bug-hunt.sh validate
       - run: ./scripts/bug-hunt.sh test
         if: github.ref == 'refs/heads/solutions'
