@@ -16,6 +16,8 @@ Repariere `Users.StatusForError`, sodass Validierungsfehler zu 400 werden und un
 ./scripts/bug-hunt.sh check 04-wrong-status-code
 ```
 
+Unter Windows: `scripts\bug-hunt.cmd check 04-wrong-status-code`.
+
 ## Erwartetes Verhalten
 
 Fehlende E-Mail ist 400, ein gültiger Nutzer ist 201, und ein unerwarteter Fehler ist 500.
@@ -25,3 +27,5 @@ Fehlende E-Mail ist 400, ein gültiger Nutzer ist 201, und ein unerwarteter Fehl
 ```bash
 ./scripts/bug-hunt.sh hint 04-wrong-status-code
 ```
+
+Unter Windows: `scripts\bug-hunt.cmd hint 04-wrong-status-code`.

@@ -16,6 +16,8 @@ Do not edit the tests. The passing behavior must stay correct.
 ./scripts/bug-hunt.sh check 05-duplicate-slug
 ```
 
+On Windows: `scripts\bug-hunt.cmd check 05-duplicate-slug`.
+
 ## Expected behavior
 
 Both spellings produce `hello-world`; surrounding punctuation and spaces are removed.
@@ -25,3 +27,5 @@ Both spellings produce `hello-world`; surrounding punctuation and spaces are rem
 ```bash
 ./scripts/bug-hunt.sh hint 05-duplicate-slug
 ```
+
+On Windows: `scripts\bug-hunt.cmd hint 05-duplicate-slug`.

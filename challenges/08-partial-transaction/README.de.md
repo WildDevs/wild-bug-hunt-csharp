@@ -16,6 +16,8 @@ Repariere `TransferService.Transfer`, sodass eine abgelehnte Überweisung beide 
 ./scripts/bug-hunt.sh check 08-partial-transaction
 ```
 
+Unter Windows: `scripts\bug-hunt.cmd check 08-partial-transaction`.
+
 ## Erwartetes Verhalten
 
 Eine gültige Überweisung aktualisiert beide Konten; eine abgelehnte Überweisung lässt Quelle, Ziel und unbeteiligte Konten unverändert.
@@ -25,3 +27,5 @@ Eine gültige Überweisung aktualisiert beide Konten; eine abgelehnte Überweisu
 ```bash
 ./scripts/bug-hunt.sh hint 08-partial-transaction
 ```
+
+Unter Windows: `scripts\bug-hunt.cmd hint 08-partial-transaction`.

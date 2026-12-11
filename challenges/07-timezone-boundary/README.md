@@ -16,6 +16,8 @@ Do not edit the tests. The passing behavior must stay correct.
 ./scripts/bug-hunt.sh check 07-timezone-boundary
 ```
 
+On Windows: `scripts\bug-hunt.cmd check 07-timezone-boundary`.
+
 ## Expected behavior
 
 23:30 UTC is already the next day in Europe/Berlin, and groups use local dates.
@@ -25,3 +27,5 @@ Do not edit the tests. The passing behavior must stay correct.
 ```bash
 ./scripts/bug-hunt.sh hint 07-timezone-boundary
 ```
+
+On Windows: `scripts\bug-hunt.cmd hint 07-timezone-boundary`.

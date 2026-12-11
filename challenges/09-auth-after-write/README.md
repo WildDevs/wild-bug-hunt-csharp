@@ -16,6 +16,8 @@ Do not edit the tests. The passing behavior must stay correct.
 ./scripts/bug-hunt.sh check 09-auth-after-write
 ```
 
+On Windows: `scripts\bug-hunt.cmd check 09-auth-after-write`.
+
 ## Expected behavior
 
 The owner and an admin can update; a non-owner gets `forbidden` and the stored content is unchanged.
@@ -25,3 +27,5 @@ The owner and an admin can update; a non-owner gets `forbidden` and the stored c
 ```bash
 ./scripts/bug-hunt.sh hint 09-auth-after-write
 ```
+
+On Windows: `scripts\bug-hunt.cmd hint 09-auth-after-write`.

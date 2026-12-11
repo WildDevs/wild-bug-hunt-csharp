@@ -16,6 +16,8 @@ Repariere `Counter.Increment` mit der Compare-and-Set-Operation des Stores statt
 ./scripts/bug-hunt.sh check 03-lost-update
 ```
 
+Unter Windows: `scripts\bug-hunt.cmd check 03-lost-update`.
+
 ## Erwartetes Verhalten
 
 Zwei gleichzeitige Inkremente ergeben 2; sequenzielle Inkremente funktionieren weiterhin.
@@ -25,3 +27,5 @@ Zwei gleichzeitige Inkremente ergeben 2; sequenzielle Inkremente funktionieren w
 ```bash
 ./scripts/bug-hunt.sh hint 03-lost-update
 ```
+
+Unter Windows: `scripts\bug-hunt.cmd hint 03-lost-update`.
