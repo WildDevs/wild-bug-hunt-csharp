@@ -25,6 +25,8 @@ same logic.
 Built by [Wild Devs](https://wild-devs.net). Questions and feedback are welcome
 in the [Discord](https://discord.wild-devs.net).
 
+All language tracks are listed in the [Wild Bug Hunt hub](https://git.wild-devs.net/WildDevs/wild-bug-hunt).
+
 ## Requirements
 
 - .NET 8 SDK or newer
@@ -107,12 +109,12 @@ On Windows, replace `./scripts/bug-hunt.sh` with `scripts\bug-hunt.cmd`. The
 | Level | Challenge | Focus |
 | --- | --- | --- |
 | Easy | `01-pagination-off-by-one` | boundaries, lists, tests |
-| Easy | `02-cache-race` | tasks, async, cache |
-| Easy | `03-lost-update` | compare-and-set, concurrency |
-| Medium | `04-wrong-status-code` | HTTP, errors, status codes |
-| Medium | `05-duplicate-slug` | strings, normalization |
+| Medium | `02-cache-race` | tasks, async, cache |
+| Hard | `03-lost-update` | compare-and-set, concurrency |
+| Easy | `04-wrong-status-code` | HTTP, errors, status codes |
+| Easy | `05-duplicate-slug` | strings, normalization |
 | Medium | `06-retry-duplicate` | retries, idempotency, state |
-| Hard | `07-timezone-boundary` | time zones, date boundaries |
+| Medium | `07-timezone-boundary` | time zones, date boundaries |
 | Hard | `08-partial-transaction` | transactions, rollback |
 | Hard | `09-auth-after-write` | authorization, side effects |
 

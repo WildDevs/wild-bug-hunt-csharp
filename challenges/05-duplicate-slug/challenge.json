@@ -1,7 +1,7 @@
 {
   "id": "05-duplicate-slug",
   "title": "Two titles, one URL",
-  "level": "medium",
+  "level": "easy",
   "time": "30-60 min",
   "concepts": ["normalization", "slugs", "uniqueness", "strings"],
   "bugClass": "logic"
