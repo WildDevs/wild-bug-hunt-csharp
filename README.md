@@ -1,4 +1,4 @@
-# Wild Bug Hunt: C#
+# Wild Bug Hunt: C\#
 
 [![CI](https://img.shields.io/badge/CI-Gitea%20Actions-2088FF?logo=gitea&logoColor=white)](https://git.wild-devs.net/WildDevs/wild-bug-hunt-csharp/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
