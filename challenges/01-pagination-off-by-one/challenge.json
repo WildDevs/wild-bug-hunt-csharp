@@ -1,0 +1,8 @@
+{
+  "id": "01-pagination-off-by-one",
+  "title": "The last page is short",
+  "level": "easy",
+  "time": "20-40 min",
+  "concepts": ["off-by-one", "pagination", "list slicing"],
+  "bugClass": "boundary"
+}

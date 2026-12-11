@@ -1,0 +1,4 @@
+.bug-hunt/
+bin/
+obj/
+*.user

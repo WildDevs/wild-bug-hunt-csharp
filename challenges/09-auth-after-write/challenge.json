@@ -1,0 +1,8 @@
+{
+  "id": "09-auth-after-write",
+  "title": "The forbidden edit still landed",
+  "level": "hard",
+  "time": "60-120 min",
+  "concepts": ["authorization", "side effects", "ordering", "state"],
+  "bugClass": "security"
+}

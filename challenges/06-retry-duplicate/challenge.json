@@ -1,0 +1,8 @@
+{
+  "id": "06-retry-duplicate",
+  "title": "The retry charged twice",
+  "level": "medium",
+  "time": "30-60 min",
+  "concepts": ["idempotency", "retries", "payments", "api contracts"],
+  "bugClass": "resilience"
+}
