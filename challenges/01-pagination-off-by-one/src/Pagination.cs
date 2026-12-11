@@ -7,7 +7,7 @@ public static class Pagination
         int safePage = Math.Max(1, page);
         int safeSize = Math.Max(1, pageSize);
         int start = (safePage - 1) * safeSize;
-        int end = Math.Min(start + safeSize - 1, items.Count);
+        int end = Math.Min(start + safeSize, items.Count);
 
         if (start >= items.Count)
         {

@@ -33,6 +33,7 @@ public sealed class PaymentService
                 return gateway.Charge(new Dictionary<string, object?>
                 {
                     ["amount"] = order.Amount,
+                    ["idempotency_key"] = order.IdempotencyKey,
                 });
             }
             catch (GatewayTimeout error)

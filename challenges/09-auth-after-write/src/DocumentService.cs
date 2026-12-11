@@ -33,14 +33,14 @@ public sealed class DocumentService
     public Document Update(User user, string documentId, string content, DocumentStore store)
     {
         Document document = store.Get(documentId);
-        Document updated = document with { Content = content };
-        store.Save(updated);
 
         if (user.Role != "admin" && user.Id != document.OwnerId)
         {
             throw new UnauthorizedAccessException("forbidden");
         }
 
+        Document updated = document with { Content = content };
+        store.Save(updated);
         return updated;
     }
 }

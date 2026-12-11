@@ -6,6 +6,6 @@ public static class Slug
 {
     public static string Slugify(string value)
     {
-        return Regex.Replace(value.Trim(), "[^a-zA-Z0-9]+", "-").Trim('-');
+        return Regex.Replace(value.Trim().ToLowerInvariant(), "[^a-z0-9]+", "-").Trim('-');
     }
 }

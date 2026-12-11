@@ -6,7 +6,9 @@ public static class Days
 {
     public static string DayKey(DateTimeOffset instant, string timeZone)
     {
-        return instant.UtcDateTime.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+        TimeZoneInfo zone = TimeZoneInfo.FindSystemTimeZoneById(timeZone);
+        DateTimeOffset local = TimeZoneInfo.ConvertTime(instant, zone);
+        return local.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
     }
 
     public static Dictionary<string, List<DateTimeOffset>> GroupByDay(

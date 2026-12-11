@@ -33,14 +33,23 @@ public sealed class TransferService
         int source = store.Balance(sourceId);
         int target = store.Balance(targetId);
 
-        store.SetBalance(sourceId, source - amount);
-
-        if (amount > 1000)
+        try
         {
-            throw new ArgumentException("transfer limit exceeded");
-        }
+            store.SetBalance(sourceId, source - amount);
 
-        store.SetBalance(targetId, target + amount);
-        return new Transfer(sourceId, targetId, amount);
+            if (amount > 1000)
+            {
+                throw new ArgumentException("transfer limit exceeded");
+            }
+
+            store.SetBalance(targetId, target + amount);
+            return new Transfer(sourceId, targetId, amount);
+        }
+        catch
+        {
+            store.SetBalance(sourceId, source);
+            store.SetBalance(targetId, target);
+            throw;
+        }
     }
 }

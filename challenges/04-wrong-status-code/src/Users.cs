@@ -15,7 +15,7 @@ public static class Users
     {
         if (error is ValidationException)
         {
-            return 500;
+            return 400;
         }
 
         return 500;

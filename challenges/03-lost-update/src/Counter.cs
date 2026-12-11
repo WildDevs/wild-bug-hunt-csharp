@@ -20,7 +20,13 @@ public sealed class Counter
 
     public void Increment()
     {
-        int current = _store.Read();
-        _store.Write(current + 1);
+        while (true)
+        {
+            int current = _store.Read();
+            if (_store.CompareAndSet(current, current + 1))
+            {
+                return;
+            }
+        }
     }
 }
