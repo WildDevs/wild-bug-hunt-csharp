@@ -16,7 +16,7 @@
   <circle cx="330" cy="258" r="150" fill="#F4512B" opacity="0.06"/>
   <rect x="0" y="0" width="900" height="4" rx="2" fill="#9B4F96"/>
 
-  <text x="48" y="56" fill="#F4512B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="4">WILD DEVS / OPEN SOURCE</text>
+  <text x="48" y="56" fill="#F4512B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="4">WILD DEVS / DEBUGGING LAB</text>
   <text x="48" y="124" fill="#F7F7F8" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="800" letter-spacing="-2">BUG HUNT</text>
   <text x="48" y="160" fill="#9B4F96" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="2">C#</text>
   <text x="48" y="200" fill="#B8B8C0" font-family="Arial, Helvetica, sans-serif" font-size="14">Nine broken projects. One bug each.</text>
