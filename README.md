@@ -6,7 +6,7 @@
 
 <p><strong>Nine broken projects. One bug each. Learn to read the failure.</strong></p>
 
-<a href="https://git.wild-devs.net/WildDevs/wild-bug-hunt-csharp/actions"><img src="https://img.shields.io/badge/CI-Gitea%20Actions-2088FF?logo=gitea&logoColor=white" alt="CI"></a>
+<a href="https://github.com/WildDevs/wild-bug-hunt-csharp/actions/workflows/ci.yml"><img src="https://github.com/WildDevs/wild-bug-hunt-csharp/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
 <a href="https://discord.wild-devs.net"><img src="https://img.shields.io/badge/Discord-join%20the%20community-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
 
@@ -25,7 +25,7 @@ same logic.
 Built by [Wild Devs](https://wild-devs.net). Questions and feedback are welcome
 in the [Discord](https://discord.wild-devs.net).
 
-All language tracks are listed in the [Wild Bug Hunt hub](https://git.wild-devs.net/WildDevs/wild-bug-hunt).
+All language tracks are listed in the [Wild Bug Hunt hub](https://github.com/WildDevs/wild-bug-hunt).
 
 ## Requirements
 
@@ -36,7 +36,7 @@ All language tracks are listed in the [Wild Bug Hunt hub](https://git.wild-devs.
 ## Quick start
 
 ```bash
-git clone https://git.wild-devs.net/WildDevs/wild-bug-hunt-csharp.git
+git clone https://github.com/WildDevs/wild-bug-hunt-csharp.git
 cd wild-bug-hunt-csharp
 ```
 

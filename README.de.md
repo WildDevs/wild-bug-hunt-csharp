@@ -7,7 +7,7 @@ bis die Tests grün sind.
 Das ist die C#-Variante der JavaScript-, Python- und Java-Tracks. Challenge-IDs
 und Szenarien sind identisch.
 
-Alle Sprach-Tracks stehen im [Wild-Bug-Hunt-Hub](https://git.wild-devs.net/WildDevs/wild-bug-hunt).
+Alle Sprach-Tracks stehen im [Wild-Bug-Hunt-Hub](https://github.com/WildDevs/wild-bug-hunt).
 
 ## Voraussetzungen
 
