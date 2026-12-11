@@ -91,6 +91,3 @@ kann später ergänzt werden, ohne den Challenge-Code zu ändern.
 ## Lizenz
 
 [MIT](LICENSE). Siehe [LICENSE](LICENSE) für den vollständigen Text.
-
-Built by [Wild Devs](https://wild-devs.net).
-

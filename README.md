@@ -163,5 +163,3 @@ or a failing edge case.
 ## License
 
 [MIT](LICENSE). See [LICENSE](LICENSE) for the full text.
-
-Built by [Wild Devs](https://wild-devs.net).
