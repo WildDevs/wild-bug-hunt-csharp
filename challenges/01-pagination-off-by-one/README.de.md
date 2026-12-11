@@ -16,6 +16,8 @@ Repariere `Pagination.Paginate`, sodass eine volle Seite genau `pageSize` Elemen
 ./scripts/bug-hunt.sh check 01-pagination-off-by-one
 ```
 
+Unter Windows: `scripts\bug-hunt.cmd check 01-pagination-off-by-one`.
+
 ## Erwartetes Verhalten
 
 Die angeforderte Seite enthält den vollen Bereich, die letzte Seite ist kurz, und eine Seite nach dem Ende ist leer.
@@ -25,3 +27,5 @@ Die angeforderte Seite enthält den vollen Bereich, die letzte Seite ist kurz, u
 ```bash
 ./scripts/bug-hunt.sh hint 01-pagination-off-by-one
 ```
+
+Unter Windows: `scripts\bug-hunt.cmd hint 01-pagination-off-by-one`.

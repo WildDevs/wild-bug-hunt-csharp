@@ -16,6 +16,8 @@ Repariere `PaymentService.Submit`, sodass jeder Versuch den Idempotenzschlüssel
 ./scripts/bug-hunt.sh check 06-retry-duplicate
 ```
 
+Unter Windows: `scripts\bug-hunt.cmd check 06-retry-duplicate`.
+
 ## Erwartetes Verhalten
 
 Ein Timeout mit anschließendem Retry erreicht das Gateway einmal, und der Beleg wird zurückgegeben.
@@ -25,3 +27,5 @@ Ein Timeout mit anschließendem Retry erreicht das Gateway einmal, und der Beleg
 ```bash
 ./scripts/bug-hunt.sh hint 06-retry-duplicate
 ```
+
+Unter Windows: `scripts\bug-hunt.cmd hint 06-retry-duplicate`.

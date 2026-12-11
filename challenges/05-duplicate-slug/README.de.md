@@ -16,6 +16,8 @@ Repariere `Slug.Slugify`, sodass der Slug kleingeschrieben ist und Satzzeichen z
 ./scripts/bug-hunt.sh check 05-duplicate-slug
 ```
 
+Unter Windows: `scripts\bug-hunt.cmd check 05-duplicate-slug`.
+
 ## Erwartetes Verhalten
 
 Beide Schreibweisen ergeben `hello-world`; umgebende Satzzeichen und Leerzeichen werden entfernt.
@@ -25,3 +27,5 @@ Beide Schreibweisen ergeben `hello-world`; umgebende Satzzeichen und Leerzeichen
 ```bash
 ./scripts/bug-hunt.sh hint 05-duplicate-slug
 ```
+
+Unter Windows: `scripts\bug-hunt.cmd hint 05-duplicate-slug`.

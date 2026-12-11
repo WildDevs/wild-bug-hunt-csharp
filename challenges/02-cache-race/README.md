@@ -16,6 +16,8 @@ Do not edit the tests. The passing behavior must stay correct.
 ./scripts/bug-hunt.sh check 02-cache-race
 ```
 
+On Windows: `scripts\bug-hunt.cmd check 02-cache-race`.
+
 ## Expected behavior
 
 The loader runs once, both callers receive the same value, and a warm key does not load again.
@@ -25,3 +27,5 @@ The loader runs once, both callers receive the same value, and a warm key does n
 ```bash
 ./scripts/bug-hunt.sh hint 02-cache-race
 ```
+
+On Windows: `scripts\bug-hunt.cmd hint 02-cache-race`.

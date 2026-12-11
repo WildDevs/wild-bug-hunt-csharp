@@ -16,6 +16,8 @@ Do not edit the tests. The passing behavior must stay correct.
 ./scripts/bug-hunt.sh check 03-lost-update
 ```
 
+On Windows: `scripts\bug-hunt.cmd check 03-lost-update`.
+
 ## Expected behavior
 
 Two concurrent increments produce 2; sequential increments keep working.
@@ -25,3 +27,5 @@ Two concurrent increments produce 2; sequential increments keep working.
 ```bash
 ./scripts/bug-hunt.sh hint 03-lost-update
 ```
+
+On Windows: `scripts\bug-hunt.cmd hint 03-lost-update`.

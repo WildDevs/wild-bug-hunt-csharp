@@ -16,6 +16,8 @@ Repariere `ValueCache.GetAsync`, sodass gleichzeitige Aufrufer für denselben Sc
 ./scripts/bug-hunt.sh check 02-cache-race
 ```
 
+Unter Windows: `scripts\bug-hunt.cmd check 02-cache-race`.
+
 ## Erwartetes Verhalten
 
 Der Loader läuft einmal, beide Aufrufer erhalten denselben Wert, und ein warmer Schlüssel lädt nicht erneut.
@@ -25,3 +27,5 @@ Der Loader läuft einmal, beide Aufrufer erhalten denselben Wert, und ein warmer
 ```bash
 ./scripts/bug-hunt.sh hint 02-cache-race
 ```
+
+Unter Windows: `scripts\bug-hunt.cmd hint 02-cache-race`.

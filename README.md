@@ -11,19 +11,38 @@ change the smallest amount of code, and run the test again. The failing test is
 the lesson.
 
 The track uses the .NET SDK directly. There is no NuGet package, no test
-framework, no Docker, no account and no backend. .NET 8 or newer and Bash are
-enough.
+framework, no Docker, no account and no backend. .NET 8 or newer is enough. The
+runner is a normal .NET console project, so Windows, macOS and Linux use the
+same logic.
 
 Built by [Wild Devs](https://wild-devs.net). Questions and feedback are welcome
 in the [Discord](https://discord.wild-devs.net).
+
+## Requirements
+
+- .NET 8 SDK or newer
+- Bash on Linux/macOS, or `cmd` on Windows
+- Nothing else
 
 ## Quick start
 
 ```bash
 git clone https://git.wild-devs.net/WildDevs/wild-bug-hunt-csharp.git
 cd wild-bug-hunt-csharp
+```
+
+Linux and macOS:
+
+```bash
 ./scripts/bug-hunt.sh list
 ./scripts/bug-hunt.sh check 01-pagination-off-by-one
+```
+
+Windows:
+
+```bat
+scripts\bug-hunt.cmd list
+scripts\bug-hunt.cmd check 01-pagination-off-by-one
 ```
 
 Open `challenges/01-pagination-off-by-one/README.md` for the scenario, the
@@ -68,6 +87,9 @@ fix and a clear explanation.
 ./scripts/bug-hunt.sh share
 ```
 
+On Windows, replace `./scripts/bug-hunt.sh` with `scripts\bug-hunt.cmd`. The
+`.sh` wrapper only starts the .NET runner; it contains no Bash logic.
+
 `check` runs the challenge project in Release mode. Each project compiles its
 `src/` and `tests/` together with `shared/TestSupport.cs`. `result` writes
 `.bug-hunt/result.json`, `.bug-hunt/result.md` and `.bug-hunt/result.svg`;
@@ -89,6 +111,18 @@ fix and a clear explanation.
 
 The nine challenge IDs and scenarios match the other language tracks. The C#
 ports are idiomatic implementations, not line-by-line translations.
+
+## Layout
+
+```text
+challenges/<slug>/src/       broken production code
+challenges/<slug>/tests/     visible tests, one console project per challenge
+challenges/<slug>/Challenge.csproj
+shared/TestSupport.cs        tiny test harness used by every challenge
+tools/BugHunt/               cross-platform .NET runner
+scripts/bug-hunt.sh          Linux/macOS wrapper
+scripts/bug-hunt.cmd         Windows wrapper
+```
 
 ## How it works
 

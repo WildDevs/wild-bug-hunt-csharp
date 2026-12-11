@@ -16,6 +16,8 @@ Repariere `DocumentService.Update`, sodass die Berechtigung vor dem Schreiben en
 ./scripts/bug-hunt.sh check 09-auth-after-write
 ```
 
+Unter Windows: `scripts\bug-hunt.cmd check 09-auth-after-write`.
+
 ## Erwartetes Verhalten
 
 Owner und Admin können bearbeiten; ein Nicht-Owner erhält `forbidden`, und der gespeicherte Inhalt bleibt unverändert.
@@ -25,3 +27,5 @@ Owner und Admin können bearbeiten; ein Nicht-Owner erhält `forbidden`, und der
 ```bash
 ./scripts/bug-hunt.sh hint 09-auth-after-write
 ```
+
+Unter Windows: `scripts\bug-hunt.cmd hint 09-auth-after-write`.
