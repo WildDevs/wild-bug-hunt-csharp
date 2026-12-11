@@ -1,7 +1,7 @@
 {
   "id": "04-wrong-status-code",
   "title": "The API blames the server",
-  "level": "medium",
+  "level": "easy",
   "time": "30-60 min",
   "concepts": ["http status", "validation", "exceptions", "api design"],
   "bugClass": "logic"

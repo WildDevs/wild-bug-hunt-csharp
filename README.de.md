@@ -7,6 +7,8 @@ bis die Tests grün sind.
 Das ist die C#-Variante der JavaScript-, Python- und Java-Tracks. Challenge-IDs
 und Szenarien sind identisch.
 
+Alle Sprach-Tracks stehen im [Wild-Bug-Hunt-Hub](https://git.wild-devs.net/WildDevs/wild-bug-hunt).
+
 ## Voraussetzungen
 
 - .NET 8 SDK oder neuer
@@ -53,12 +55,12 @@ Unter Windows `./scripts/bug-hunt.sh` durch `scripts\bug-hunt.cmd` ersetzen.
 | Level | Challenge |
 | --- | --- |
 | easy | 01-pagination-off-by-one |
-| easy | 02-cache-race |
-| easy | 03-lost-update |
-| medium | 04-wrong-status-code |
-| medium | 05-duplicate-slug |
+| medium | 02-cache-race |
+| hard | 03-lost-update |
+| easy | 04-wrong-status-code |
+| easy | 05-duplicate-slug |
 | medium | 06-retry-duplicate |
-| hard | 07-timezone-boundary |
+| medium | 07-timezone-boundary |
 | hard | 08-partial-transaction |
 | hard | 09-auth-after-write |
 

@@ -1,7 +1,7 @@
 {
   "id": "02-cache-race",
   "title": "Two requests, one load",
-  "level": "easy",
+  "level": "medium",
   "time": "20-40 min",
   "concepts": ["race condition", "in-flight requests", "async", "cache"],
   "bugClass": "concurrency"
